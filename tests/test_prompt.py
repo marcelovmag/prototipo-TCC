@@ -6,8 +6,8 @@ from types import SimpleNamespace
 
 import pytest
 
-from solidity_copilot.cli import _solidity_version_constraint
 from solidity_copilot import cli
+from solidity_copilot.cli import _solidity_version_constraint
 from solidity_copilot.markdown_report import build_markdown_report
 from solidity_copilot.models import AnalysisInput
 from solidity_copilot.prompt import build_review_prompt

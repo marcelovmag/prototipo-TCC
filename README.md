@@ -4,7 +4,7 @@ Protótipo de um copiloto de desenvolvimento Solidity que combina o analisador e
 
 ## Escopo inicial
 
-O MVP recebe um arquivo `.sol`, executa o Slither, envia o código e o relatório JSON ao Gemini e grava uma revisão Markdown. A resposta é uma sugestão para revisão humana: o protótipo não aplica alterações automaticamente e não afirma que um contrato está seguro.
+O script recebe um arquivo `.sol`, executa o Slither, envia o código e o relatório JSON ao Gemini e grava uma revisão Markdown. A resposta é uma sugestão para revisão humana: o protótipo não aplica alterações automaticamente e não afirma que um contrato está seguro.
 
 ## Estrutura
 
